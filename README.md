@@ -47,7 +47,7 @@ Je développe avec des agents IA (Cursor, Claude Code) que je pilote comme une �
 
 ### 📫 Me contacter
 
-✉️ [matecher@techer.digital](mailto:matecher@techer.digital) · 💼 [LinkedIn](https://www.linkedin.com/in/mo%C3%AFse-techer-36a168328) · 🧑‍💻 [Malt](https://www.malt.fr/profile/moisearheltecher)
+✉️ [techermoisearhel@gmail.com](mailto:techermoisearhel@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mo%C3%AFse-techer-36a168328) · 🧑‍💻 [Malt](https://www.malt.fr/profile/moisearheltecher)
 <!-- Ajouter 🌐 [techer.digital](https://techer.digital) quand le site sera de nouveau en ligne (erreur 500 le 4 déc. 2026) -->
 
 Ouvert aux missions **React / TypeScript** (régie ou forfait) et aux projets **chatbot / agent IA** pour PME.
